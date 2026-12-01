@@ -1,4 +1,4 @@
-# Source relational model
+# Modelo relacional de origen
 
 ```mermaid
 erDiagram
@@ -32,4 +32,4 @@ erDiagram
     }
 ```
 
-Each transaction requires one cardholder and one merchant. A dimension record can exist without transactions.
+Cada transacción requiere un titular de tarjeta y un comerciante. Un registro de dimensión puede existir sin transacciones.
