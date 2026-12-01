@@ -1,0 +1,6 @@
+*.[cC][sS][vV]
+*.[cC][sS][vV].*
+*.[pP][aA][rR][qQ][uU][eE][tT]
+__pycache__/
+.env
+.env.*
